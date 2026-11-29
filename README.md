@@ -90,7 +90,7 @@ How it works
 
 ## Settings
 
-All the settings are in one block near the top of `apriltag_pygame_bounce_fast.py`. Open it in any text editor, change a value, save, and run the program again.
+All the settings are in one block near the top of the code.
 
 | Setting | Default | What it does |
 |---|---|---|
