@@ -17,7 +17,7 @@ The game is drawn on top of the live camera picture, so it looks like the ball i
 ---
 
 ## What you need
-- A computer with a webcam | Windows, macOS or Linux. A USB webcam works too. |
+- A computer with a webcam | Windows, macOS or Linux. A USB webcam works too.
 - Python 3.9 or newer (Python 3.13 worked in testing)
 - Printed AprilTags (Family `tag36h11`)
 
