@@ -82,30 +82,22 @@ Settings
 
 All the settings are in one block near the top of the code.
 
-   CAPTURE_W ,  CAPTURE_H    1920, 1080   size requested from the camera
-   CAPTURE_FPS    30   frame rate requested from the camera  
-   GAME_W    1280   width of the game, detection picture and window. Bigger = sharper and tags found from farther away, but slower  
-   GAME_FPS    60   how often the game updates and redraws  
-   HIT_SCALE    1.0   size of the platform compared to the tag. Try 1.3 for easier hits  
-   PLATFORM_HOLD    0.25   seconds a platform stays after its tag disappears  
-   PLATFORM_FOLLOW_TIME    0.03   seconds a platform takes to catch up with its tag. 0 = jumps straight to it  
-   PLATFORM_VEL_SMOOTH    0.5   smooths platform speed. 1 = no smoothing  
-   DEBUG    True   draws outlines around the ball and platforms  
-   BASE_GRAVITY ,  BASE_BALL_SPEED ,  BASE_MAX_BALL_SPEED ,  AIR_RESISTANCE ,  PLATFORM_INFLUENCE    see file   the game feel (tuned for a screen 500 px tall, scaled automatically)  
-   SUBSTEPS    10   tiny steps per game frame. More = more accurate, slower  
+   CAPTURE_W ,  CAPTURE_H - 1920, 1080   size requested from the camera
+   CAPTURE_FPS - 30   frame rate requested from the camera  
+   GAME_W  - 1280   width of the game, detection picture and window. Bigger = sharper and tags found from farther away, but slower  
+   GAME_FPS - 60   how often the game updates and redraws  
+   HIT_SCALE - 1.0   size of the platform compared to the tag. Try 1.3 for easier hits  
+   PLATFORM_HOLD - 0.25   seconds a platform stays after its tag disappears  
+   PLATFORM_FOLLOW_TIME - 0.03   seconds a platform takes to catch up with its tag. 0 = jumps straight to it  
+   PLATFORM_VEL_SMOOTH - 0.5   smooths platform speed. 1 = no smoothing  
+   DEBUG - True   draws outlines around the ball and platforms  
+   BASE_GRAVITY ,  BASE_BALL_SPEED ,  BASE_MAX_BALL_SPEED ,  AIR_RESISTANCE ,  PLATFORM_INFLUENCE - changes game stats  
+   SUBSTEPS  - 10 tiny steps per game frame. More = more accurate, slower  
 
-### Optional ball picture
-If a file called  jumpy.png  is in a folder named  assets  next to the script, it is used as the ball. If not, a plain yellow ball is drawn.
 
 Known limitations
 
 - Detection runs on the shrunk picture ( GAME_W  wide), so tags far from the camera are harder to find than at full resolution.
 - Only the  tag36h11  family is set up by default.
 - One platform per tag ID: two tags with the same ID at once count as one.
-- Performance depends on your computer and camera. The program was developed and checked with a simulated camera, so real-world frame rates will vary.
-
-Credits
-
-- [AprilTag](https://april.eecs.umich.edu/software/apriltag) visual fiducials, from the APRIL Robotics Laboratory at the University of Michigan, via the [ pupil-apriltags ](https://github.com/pupil-labs/apriltags) Python bindings.
-- [OpenCV](https://opencv.org/) for the camera and video window.
-- [pygame](https://www.pygame.org/) for the game drawing and collision masks.
+- Performance depends on your computer and camera
