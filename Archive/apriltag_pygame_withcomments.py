@@ -875,7 +875,7 @@ while True:
         time.sleep(spare)
 
 
-# Close the game
+# End the game
 vision.stop()
 camera.release()
 cv2.destroyAllWindows()
